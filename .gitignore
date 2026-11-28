@@ -1,0 +1,6 @@
+*.exe
+*.zip
+*.dll
+*.pdb
+.DS_Store
+Thumbs.db
